@@ -1,0 +1,114 @@
+.technologies {
+  background: #000;
+  color: #fff;
+  padding: 80px 20px;
+  text-align: center;
+  position: relative;
+}
+
+.tech-title {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+.tech-title span {
+  color: #facc15;
+}
+.tech-subtitle {
+  max-width: 700px;
+  margin: 0 auto 60px;
+  font-size: 1.1rem;
+  color: #ccc;
+}
+
+.snake-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+
+/* Tech rows */
+.tech-row {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 20px;
+  position: relative;
+}
+
+.tech-row.reverse {
+  flex-direction: row-reverse;
+  justify-content: flex-start;
+}
+
+
+/* Horizontal line */
+.line {
+  position: relative;
+  flex: 1;
+  height: 3px;
+  background: #6b21a8; /* purple snake line */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+
+/* Icons */
+.icons {
+  display: flex;
+  gap: 40px; /* spacing between icons */
+  font-size: 2rem;
+  background: transparent;
+  position: relative;
+  z-index: 2;
+}
+
+.icons > * {
+  background: #000;       /* black circle bg */
+  padding: 15px;
+  border-radius: 50%;
+  border: 2px solid #6b21a8; /* outline same as line */
+}
+
+/* Category boxes */
+.category {
+  min-width: 180px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-align: center;
+  z-index: 3;
+  color: #fff;
+}
+
+/* Colors for categories */
+.frontend { background: #6b21a8; }
+.backend { background: #1e40af; }
+.db { background: #d97706; }
+.cloud { background: #be123c; }
+.mobile { background: #1d4ed8; }
+.emerging { background: #15803d; }
+
+/* Snake connectors (curves between rows) */
+.tech-row:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  bottom: -40px;
+  width: 40px;
+  height: 40px;
+  border: 3px solid #6b21a8;
+  border-top: none;
+  border-left: none;
+  background: transparent;
+}
+
+.tech-row.reverse:not(:last-child)::after {
+  right: 180px; /* align with category box */
+  border-radius: 0 0 20px 0;
+}
+
+.tech-row:not(.reverse):not(:last-child)::after {
+  left: 180px;
+  border-radius: 0 0 0 20px;
+}

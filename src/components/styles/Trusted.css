@@ -1,0 +1,125 @@
+.trusted {
+  text-align: center;
+  padding: 4rem 1rem;
+  background: #fff;
+}
+
+.trusted-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.trusted-title span {
+  color: #f7941d; /* orange */
+}
+
+.trusted-subtitle {
+  max-width: 700px;
+  margin: 0 auto 2rem;
+  color: #555;
+  font-size: 1rem;
+}
+
+/* Carousel container */
+.testimonial-carousel {
+  overflow: hidden;
+  position: relative;
+  max-width: 700px;
+  margin: 0 auto 2rem;
+}
+
+.testimonial-track {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.testimonial-card {
+  flex: 0 0 100%;
+  border: 2px solid #f7941d;
+  border-radius: 8px;
+  padding: 1.5rem;
+  background: #fce3c3;
+  margin: 0 10px;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+.testimonial-text {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+/* Footer with stars (left) and author info (right) */
+.testimonial-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stars {
+  color: #f7941d;
+  font-size: 1.2rem;
+}
+
+.author-info {
+  text-align: right;
+}
+
+.testimonial-author {
+  font-weight: bold;
+  margin-bottom: 0.2rem;
+}
+
+.testimonial-role {
+  font-style: italic;
+  color: #f7941d;
+  font-size: 0.9rem;
+}
+
+/* Controls */
+.testimonial-controls {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.testimonial-controls button {
+  background: #f7941d;
+  border: none;
+  padding: 0.4rem 0.7rem;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.testimonial-controls button:hover {
+  background: #d67a0c;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .trusted-title {
+    font-size: 1.5rem;
+  }
+
+  .testimonial-card {
+    padding: 1rem;
+  }
+
+  .testimonial-text {
+    font-size: 1rem;
+  }
+
+  .stars {
+    font-size: 1rem;
+  }
+
+  .testimonial-controls button {
+    font-size: 0.9rem;
+    padding: 0.3rem 0.6rem;
+  }
+}

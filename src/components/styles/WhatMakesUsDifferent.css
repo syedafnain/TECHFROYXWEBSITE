@@ -1,0 +1,106 @@
+
+
+.different-section {
+  text-align: center;
+  padding: 60px 20px;
+  background: #fffaf6;
+}
+
+.different-title {
+  font-size: 40px;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.different-title span {
+  color: #f7901d;
+}
+
+
+ .different-subtitle  {
+  font-size: 16px;
+  color: #555;
+  max-width: 700px;
+  margin: 0 auto 40px auto;
+  line-height: 1.6;
+    
+}
+
+
+.different-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.different-card {
+  padding: 40px 25px;
+  min-height: 220px;   /* ✅ makes them rectangular */
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.different-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.different-card.white {
+  background: #fff;
+  border: 1px solid #eee;
+  color: #222;
+}
+
+.different-card.orange {
+  background: #f7901d;
+  color: #fff;
+}
+
+.different-card .icon {
+  font-size: 40px; /* ✅ Bigger, consistent */
+  margin-bottom: 15px;
+}
+
+
+.different-card .icon {
+  font-size: 70px;
+  margin-bottom: 15px;
+}
+
+/* White card → orange icons */
+.different-card.white .icon {
+  color: #f7901d;
+}
+
+/* Orange card → white icons */
+.different-card.orange .icon {
+  color: #fff;
+}
+
+/* Responsive */
+
+/* Tablets */
+@media (max-width: 992px) {
+  .different-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .different-card {
+    min-height: 200px;
+  }
+}
+
+/* Mobiles */
+@media (max-width: 600px) {
+  .different-grid {
+    grid-template-columns: 1fr;
+  }
+  .different-card {
+    min-height: auto;
+    padding: 30px 20px;
+  }
+  .different-title {
+    font-size: 24px;
+  }
+}
